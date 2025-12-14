@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANIMEPORT - ប័ណ្ណសញ្ញាប័ត្រ Anime</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;600;700&family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <!-- Enhanced Logo -->
+            <a href="#home" class="logo">
+                <i class="fas fa-ghost logo-icon"></i>
+                <div class="logo-text">ANIMEPORT</div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">ទំព័រដើម</a></li>
+                    <li><a href="#about" class="nav-link">អំពីខ្ញុំ</a></li>
+                    <li><a href="#portfolio" class="nav-link">ការងារ</a></li>
+                    <li><a href="#skills" class="nav-link">ជំនាញ</a></li>
+                    <li><a href="#contact" class="nav-link">ទំនាក់ទំនង</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav" id="mobileNav">
+                <ul class="mobile-nav-links">
+                    <li><a href="#home" class="mobile-nav-link active">
+                        <i class="fas fa-home"></i>ទំព័រដើម
+                    </a></li>
+                    <li><a href="#about" class="mobile-nav-link">
+                        <i class="fas fa-user"></i>អំពីខ្ញុំ
+                    </a></li>
+                    <li><a href="#portfolio" class="mobile-nav-link">
+                        <i class="fas fa-briefcase"></i>ការងារ
+                    </a></li>
+                    <li><a href="#skills" class="mobile-nav-link">
+                        <i class="fas fa-star"></i>ជំនាញ
+                    </a></li>
+                    <li><a href="#contact" class="mobile-nav-link">
+                        <i class="fas fa-envelope"></i>ទំនាក់ទំនង
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-greeting">សួស្តី! ខ្ញុំជា</span>
+                    <h1 class="hero-title">
+                        <span class="name">សុខ សុភា</span><br>
+                        <span style="color: var(--light);">ANIME ARTIST</span>
+                    </h1>
+                    <h2 class="hero-subtitle">អ្នកគូររូប Anime និងរចនាតួអក្សរ</h2>
+                    <p class="hero-description">
+                        ខ្ញុំជាអ្នកច្នៃប្រឌិតរូបភាព anime ដែលមានចំណង់ចំណូលចិត្តយ៉ាងខ្លាំងក្លាចំពោះការរចនាតួអក្សរ និងការដាក់ពណ៌។ 
+                        ជាមួយនឹងបទពិសោធន៍ជាង ៥ឆ្នាំ ខ្ញុំបានបង្កើតរូបភាពដ៏គួរឱ្យចាប់អារម្មណ៍សម្រាប់ហ្គេម កាតុង និងកម្មវិធីផ្សេងៗ។
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i>ចាប់ផ្ដើមគម្រោង
+                        </a>
+                        <a href="#portfolio" class="btn btn-secondary">
+                            <i class="fas fa-eye"></i>មើលការងារ
+                        </a>
+                    </div>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-artstation"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-deviantart"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
+                             alt="Anime Artist - សុខ សុភា" 
+                             class="profile-image">
+                        <div class="floating-elements">
+                            <div class="floating-element"></div>
+                            <div class="floating-element"></div>
+                            <div class="floating-element"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">អំពីខ្ញុំ</h2>
+                <p class="section-subtitle">ស្គាល់ខ្ញុំបន្តិចទៀត</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80" 
+                         alt="អំពីសុខ សុភា">
+                </div>
+                
+                <div class="about-text">
+                    <h3>អ្នកគូររូប Anime ដែលមានចំណង់ចំណូលចិត្ត</h3>
+                    <p>
+                        ខ្ញុំបានចាប់ផ្ដើមគូររូបតាំងពីខ្ញុំនៅវ័យកុមារ។ ក្រោយមកខ្ញុំបានរកឃើញការស្រលាញ់រូបភាព anime 
+                        និងបានរៀនគូររូបតាមរចនាប័ទ្មដែលខ្ញុំពេញចិត្ត។
+                    </p>
+                    <p>
+                        ខ្ញុំមានបទពិសោធន៍ជាង ៥ឆ្នាំក្នុងការបង្កើតរូបភាព anime និងការរចនាតួអក្សរសម្រាប់ហ្គេម និងកាតុង។ 
+                        ខ្ញុំតែងតែស្វែងរកវិធីថ្មីៗដើម្បីអភិវឌ្ឍជំនាញរបស់ខ្ញុំ។
+                    </p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>5+</h4>
+                            <p>ឆ្នាំបទពិសោធន៍</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100+</h4>
+                            <p>គម្រោងរួចរាល់</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>50+</h4>
+                            <p>អតិថិជនពេញចិត្ត</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ជំនាញរបស់ខ្ញុំ</h2>
+                <p class="section-subtitle">អ្វីដែលខ្ញុំចេះធ្វើ</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>ការរចនាតួអក្សរ</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>ការដាក់ពណ៌ Digital</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Animation 2D</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>ការគូរក្បូក</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>UI/UX Design</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>ការរចនាក្រុមហ៊ុន</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ការងាររបស់ខ្ញុំ</h2>
+                <p class="section-subtitle">គម្រោងថ្មីៗរបស់ខ្ញុំ</p>
+            </div>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">ទាំងអស់</button>
+                <button class="filter-btn" data-filter="character">តួអក្សរ</button>
+                <button class="filter-btn" data-filter="illustration">រូបភាព</button>
+                <button class="filter-btn" data-filter="game">ហ្គេម</button>
+                <button class="filter-btn" data-filter="manga">ម៉ង់ហ្គា</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="character">
+                    <img src="https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
+                         alt="តួអក្សរហ្គេម RPG" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>តួអក្សរហ្គេម RPG</h3>
+                        <p>ការរចនាតួអក្សរសម្រាប់ហ្គេម RPG ប្រឌិត "Realm of Legends"</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Character Design</span>
+                            <span class="portfolio-tag">Game Art</span>
+                            <span class="portfolio-tag">Fantasy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="illustration">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1468&q=80" 
+                         alt="ការដាក់ពណ៌ Scene" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>ការដាក់ពណ៌ Scene</h3>
+                        <p>ការដាក់ពណ៌រូបភាពនៅក្នុងពិភពប្រឌិតសម្រាប់កាតុងថ្មី</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Digital Painting</span>
+                            <span class="portfolio-tag">Environment</span>
+                            <span class="portfolio-tag">Fantasy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="manga">
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
+                         alt="ការបង្កើត Manga" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>ការបង្កើត Manga</h3>
+                        <p>ការគូររូបមួយជំពូកសម្រាប់ manga ដែលខ្ញុំកំពុងបង្កើត</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Manga</span>
+                            <span class="portfolio-tag">Comic Art</span>
+                            <span class="portfolio-tag">Storytelling</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="game">
+                    <img src="https://images.unsplash.com/photo-1611068813580-b07ef920964b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
+                         alt="តួអក្សរហ្គេម Mobile" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>តួអក្សរហ្គេម Mobile</h3>
+                        <p>ការរចនាតួអក្សរសម្រាប់ហ្គេម mobile ប្រភេទ casual</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Game Design</span>
+                            <span class="portfolio-tag">Mobile Game</span>
+                            <span class="portfolio-tag">Casual</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="character">
+                    <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80" 
+                         alt="ការរចនាតួអក្សរ Anime" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>ការរចនាតួអក្សរ Anime</h3>
+                        <p>ការរចនាតួអក្សរ anime សម្រាប់គម្រោងផ្ទាល់ខ្លួន</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Anime Style</span>
+                            <span class="portfolio-tag">Character Design</span>
+                            <span class="portfolio-tag">Original</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="illustration">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" 
+                         alt="រូបភាព Promotional" class="portfolio-image">
+                    <div class="portfolio-info">
+                        <h3>រូបភាព Promotional</h3>
+                        <p>រូបភាព promotional សម្រាប់ការផ្សាយពាណិជ្ជកម្មហ្គេម</p>
+                        <div class="portfolio-tags">
+                            <span class="portfolio-tag">Promotional Art</span>
+                            <span class="portfolio-tag">Marketing</span>
+                            <span class="portfolio-tag">Key Visual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ទំនាក់ទំនង</h2>
+                <p class="section-subtitle">ចូលរួមជាមួយខ្ញុំ</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">ឈ្មោះរបស់អ្នក</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">អ៊ីមែល</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">ប្រធានបទ</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">សារ</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> ផ្ញើសារ
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>ទីតាំង</h3>
+                            <p>ភ្នំពេញ, កម្ពុជា</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>អ៊ីមែល</h3>
+                            <p>sopheak.anime@example.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>ទូរស័ព្ទ</h3>
+                            <p>+855 12 345 678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>ម៉ោងធ្វើការ</h3>
+                            <p>ច័ន្ទ - សុក្រ: 8:00 - 17:00</p>
+                            <p>សៅរ៍: 8:00 - 12:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-artstation"></i></a>
+                        <a href="#"><i class="fab fa-deviantart"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ANIMEPORT</h3>
+                    <p>អ្នកគូររូប Anime និងរចនាតួអក្សរ ដែលមានចំណង់ចំណូលចិត្តយ៉ាងខ្លាំងក្លាចំពោះសិល្បៈឌីជីថល។</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>តំណភ្ជាប់រហ័ស</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> ទំព័រដើម</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> អំពីខ្ញុំ</a></li>
+                        <li><a href="#portfolio"><i class="fas fa-chevron-right"></i> ការងារ</a></li>
+                        <li><a href="#skills"><i class="fas fa-chevron-right"></i> ជំនាញ</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> ទំនាក់ទំនង</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>សេវាកម្ម</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> ការរចនាតួអក្សរ</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> ការដាក់ពណ៌ Digital</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Animation 2D</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> ការគូរក្បូក</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> ការបង្រៀន</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>ទំនាក់ទំនង</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-envelope"></i> sopheak.anime@example.com</a></li>
+                        <li><a href="#"><i class="fas fa-phone"></i> +855 12 345 678</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> ភ្នំពេញ, កម្ពុជា</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 ANIMEPORT. រក្សាសិទ្ធិគ្រប់យ៉ាង។ រចនាដោយស្នេហាជាតិ Anime</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
